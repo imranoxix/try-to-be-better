@@ -1,21 +1,18 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Try To Be Better 🎯
 
-# Run and deploy your AI Studio app
+A gamified self-improvement mobile application designed to help you build real-life discipline through a virtual farming system.
 
-This contains everything you need to run your app locally.
+## ✨ Features
+- **🔑 Custom Authentication:** Secure sign-up and login.
+- **🙋‍♂️ Gender Selection & Custom Avatars:** Choose your character (Boy/Girl) and give them a unique name.
+- **🎮 Gamified Habits (XP System):** Earn XP by completing daily tasks and use it to grow your virtual farm.
+- **⚠️ The Discipline Penalty:** If you fail to maintain your daily habits, your farm will wither and die!
 
-View your app in AI Studio: https://ai.studio/apps/8448879c-7b2d-4f5a-b1fb-927dcd0a43b5
+## 📅 Core Daily Tasks
+1. **💧 Water Intake:** Keep tracked and drink between 3L to 4L daily.
+2. **🏋️‍♂️ Physical Workout:** Exercise for a minimum of 20 minutes up to 1 hour daily.
+3. **➕ Custom Tasks:** Add your own goals like learning Python, reading, or running.
 
-## Run Locally
-
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
-
-
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+## 🛠️ Built With
+- Kotlin & Android SDK
+- Modern Jetpack Compose UI
