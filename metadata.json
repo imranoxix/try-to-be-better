@@ -1,6 +1,0 @@
-{
-  "name": "Try To Be Better",
-  "description": "Gamified self-improvement app. Build healthy habits, earn XP, and grow a virtual farm! Failure to complete habits makes your farm wither and die.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
